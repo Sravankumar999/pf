@@ -10,7 +10,31 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# Netlify concatenates Cache-Control values when multiple rules match a path,
+# so these rules are kept non-overlapping: long immutable cache for fingerprint-safe
+# subfolders, short cache for the resume files that keep their name when updated.
 [[headers]]
-  for = "/assets/*"
+  for = "/assets/css/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/SravanKumar_Resume.pdf"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    Content-Disposition = "inline"
+
+[[headers]]
+  for = "/assets/SravanKumar_Resume.docx"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
