@@ -354,3 +354,19 @@ strong { color: var(--text); font-weight: 600; }
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Cert verification + inline text links */
+.cert-card__cid {
+  margin-top: 10px; font-size: 0.68rem; color: var(--text-mute);
+  font-family: "JetBrains Mono", monospace; word-break: break-all;
+}
+.cert-card__verify {
+  display: inline-block; margin-top: 10px; font-size: 0.8rem;
+  color: var(--accent); border-bottom: 1px dashed var(--border-strong);
+  transition: color 0.2s ease;
+}
+.cert-card__verify:hover { color: var(--accent-deep); }
+.contact__intro p a {
+  color: var(--accent); border-bottom: 1px dashed var(--border-strong);
+}
+.contact__intro p a:hover { color: var(--accent-deep); }
