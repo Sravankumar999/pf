@@ -278,6 +278,7 @@ strong { color: var(--text); font-weight: 600; }
 .contact-card__icon { color: var(--accent); margin-bottom: 8px; }
 .contact-card__k { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-mute); font-family: var(--mono); }
 .contact-card__v { font-size: 0.95rem; color: var(--text); font-weight: 600; word-break: break-word; }
+.contact-card--wide { grid-column: 1 / -1; }
 
 /* ---------- Footer ---------- */
 .footer { border-top: 1px solid var(--border); padding: 28px 0; }
