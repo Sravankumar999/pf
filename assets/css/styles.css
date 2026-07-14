@@ -349,6 +349,7 @@ strong { color: var(--text); font-weight: 600; }
   .exp-card__meta { text-align: left; align-items: flex-start; }
   .section { padding: 64px 0; }
   .nav__name { display: none; }
+  .nav__resume { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
